@@ -32,13 +32,13 @@ integración (Failsafe):
 
 | Paquete | % Instrucciones | % Ramas | Observación |
 |---|---|---|---|
-| `domain.model` | | | |
-| `application.usecase` | | | |
+| `domain.model` |96 |n/a | |
+| `application.usecase` |100 |100 | |
 | `application.port.out` | | | (interfaz, sin lógica que cubrir) |
-| `infrastructure.persistence` | | | |
-| `delivery.rest` | | | |
-| `config` | | | |
-| **Global** | | | |
+| `infrastructure.persistence` |56 |0 | |
+| `delivery.rest` |88 |n/a | |
+| `config` |100 |n/a | |
+| **Global** |79 |66 | |
 
 ## Clases difíciles de cubrir al 100% (y por qué)
 
