@@ -34,6 +34,4 @@ que distingue a una prueba de integración de una unitaria con mock: aquí se
 verifica el efecto persistido, no solo la llamada al colaborador.
 
 ## Evidencia de ejecución
-
-> Reemplace esta sección con una captura de `mvn clean verify` mostrando
-> `RegistryIT` en verde (7/7 pruebas), tomada al ejecutar el proyecto.
+<img width="1274" height="513" alt="image" src="https://github.com/user-attachments/assets/0cef1955-fb86-47b3-aae0-bc9cae4538c8" />
