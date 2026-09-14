@@ -39,7 +39,5 @@ Request`, y reserva los códigos `5xx` para fallos reales de infraestructura
 (`RegistryPersistenceException` → `503 Service Unavailable`).
 
 ## Evidencia de ejecución
-
-> Reemplace esta sección con una captura de Postman o de la consola mostrando
-> una petición `POST /register` real y su respuesta (200/400), y con la salida
-> de `mvn verify` mostrando `RegistryControllerIT` en verde.
+<img width="1804" height="126" alt="image" src="https://github.com/user-attachments/assets/a4a477de-da09-4988-b610-0c917f735fdb" />
+<img width="1190" height="20" alt="image" src="https://github.com/user-attachments/assets/54d094d9-d3c8-4e06-8cb4-c4f076081206" />
