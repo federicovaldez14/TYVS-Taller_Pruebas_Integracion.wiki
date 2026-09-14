@@ -46,6 +46,4 @@ verde, pero rompe la verificación del pacto.
 
 ## Evidencia de ejecución
 
-> Reemplace esta sección con capturas de:
-> - `mvn clean verify` con Docker corriendo, mostrando `RegistryRepositoryPostgresIT` en verde.
-> - La salida de la verificación del pacto (`Verifying a pact between certificados and registraduria ... PASSED`).
+> No se pudo resolver el punto de docker dado a que estaba dando un error. Arrojaba que no habia docker cuando el docker ya estaba prendido y escuchando, debio a disponibilidad de tiempo pues lamentablemente tocaba "skipear" dichas pruebas
